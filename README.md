@@ -18,23 +18,25 @@ python main.py    (python3の人もいます)
 build.cmdを実行するとexeが生成されます
 Linuxなどの人はpyinstaller --onefile --noconsole main.pyでビルドできますよ
 ※没データも入ってます
+二次配布するときは　著作権　ごんざえもん太郎と明記してください
 ----------------------------------------------------------------------------------
 Controls!!
 Stage Select: Keys 1–9
 Arrow Keys: Move & Jump
-'O' Key: Commit suicide
-Spacebar: Double speed
+O Key: Commit Suicide
+Spacebar: Double Speed
 This game uses `pygame`. Please download the Windows installer (64-bit) from the following link:
 https://www.python.org/downloads/release/python-31315/
 Once downloaded, open the installer, check the box labeled "Add Python.exe to PATH," and click "Install Now."
-After the installation is complete, go to the address bar of the folder containing this text file and type `cmd`.
-A black window (command prompt) will appear; type the following command:
+After the installation is complete, go to the folder containing this text file, type `cmd` into the address bar, and press Enter.
+A black command prompt window will appear; type the following command:
 `pip install pygame==1.9.6 numpy==1.22.0 pyinstaller`
 (If you are using Linux or a similar system, please use a tool like `venv`.)
-Once the installation is finished, type:
-`python main.py` (or `python3 main.py`, depending on your setup)
+Once the installation is finished, run the game by typing:
+`python main.py` (or `python3 main.py`, depending on your system)
 The game will then launch.
 Feel free to modify the game!
 Running `build.cmd` will generate an executable (`.exe`) file.
-If you are on Linux or a similar system, you can build it using: `pyinstaller --onefile --noconsole main.py`
-*Note: Unused/scrapped data is also included.
+On Linux or similar systems, you can build it using: `pyinstaller --onefile --noconsole main.py`
+*Note: Unused/scrapped data is also included.*
+If you redistribute this game, please credit the copyright holder as "GonzaemonTarou."
