@@ -9,7 +9,7 @@ https://www.python.org/downloads/release/python-31315/
 そしたら開いて、Add Python.exe to PATH にチェックをいれて、install now
 をクリックしてください
 そしたらインストールできるので、このテキストがあるフォルダのアドレスバーでcmdと打ちます。
-黒い画面が出るので、そこで、pip install pygame==1.9.6 numpy==1.22.0 pyinstaller
+黒い画面が出るので、そこで、pip install pygame numpy pyinstaller
 と打ちます(Linuxの人などはvenvとか使ってやってください)
 そしたらインストールできるので、そこで
 python main.py    (python3の人もいます)
@@ -30,7 +30,7 @@ https://www.python.org/downloads/release/python-31315/
 Once downloaded, open the installer, check the box labeled "Add Python.exe to PATH," and click "Install Now."
 After the installation is complete, go to the folder containing this text file, type `cmd` into the address bar, and press Enter.
 A black command prompt window will appear; type the following command:
-`pip install pygame==1.9.6 numpy==1.22.0 pyinstaller`
+`pip install pygame numpy pyinstaller`
 (If you are using Linux or a similar system, please use a tool like `venv`.)
 Once the installation is finished, run the game by typing:
 `python main.py` (or `python3 main.py`, depending on your system)
